@@ -1,0 +1,45 @@
+.App {
+  text-align: center;
+  font-family: 'Gill Sans';
+}
+
+header{
+  background-color: #ddd;
+  font-size: 48px;
+  color: black;
+}
+
+.buttonContainer{
+  background-color: #ddd;
+}
+
+.btnSetValue{
+  background-color: #ccc;
+  border: black solid 1px;
+  color: black;
+  width: 50px;
+  height: 50px;
+}
+
+.btnSetValue:hover{
+  background-color: #bbb;
+}
+
+.boardContainer{
+  background-color: #eee;
+  height: 600px;
+  padding: 75px;
+}
+
+.btnBoard{
+  background-color: #efe;
+  width: 50px;
+  height: 50px;
+  color: black;
+  border: 1px solid black;
+  margin: 0;
+}
+
+.btnBoard:hover{
+  background-color: #efe;
+}
